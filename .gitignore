@@ -1,0 +1,8 @@
+# Ignore everything in this folder by default (protects personal photos & videos)
+*
+
+# Only track project files
+!.gitignore
+!README.md
+!requirements.txt
+!duplicate_finder.py
